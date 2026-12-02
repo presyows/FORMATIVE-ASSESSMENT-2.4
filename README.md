@@ -24,3 +24,17 @@ Follow Formatting Rules
 
 git add .
 git commit -m "Changed the dashes to commas for better visual appearance."
+
+
+As students, we have first hand experience to the reliable online resources and websites to study. And for programming, we have quite a few. 
+
+W3Schools: A website with quick and easy tutorials, syntax lookups, and examples many different languages like HTML, CSS, JavaScript, and the classic Python. 
+
+freeCodeChamp: A 100% free curriculum covering web development, Python, databases, and more, complete with projects and even certifications.
+
+GitHub Skills: Of course, the classic, GitHub’s official interactive courses that teach you version control, pull requests, GitHub Pages, and Codespaces directly inside real repositories. 
+
+Learn Git Branching: A visual, browser-based sandbox that turns Git commands—like branching, and merging—into fun, step by step puzzle levels.
+
+git add. 
+git commit -m "Added "reliabke resources in learning how to utilize github"
