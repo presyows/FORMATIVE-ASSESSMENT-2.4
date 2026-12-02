@@ -12,12 +12,13 @@ utilize github
 
 
 **Git Best Practices**
--Commit Related Changes
--Commit Often
--Don't Commit Half-Done Work
--Test Your Code Before You Commit
--Write Good Commit Messages
--Use Branches
--Agree on A Workflow
--Follow Formatting Rules
+
+Commit Related Changes,
+Commit Often,
+Don't Commit Half-Done Work,
+Test Your Code Before You Commit,
+Write Good Commit Messages,
+Use Branches,
+Agree on A Workflow,
+Follow Formatting Rules
 
