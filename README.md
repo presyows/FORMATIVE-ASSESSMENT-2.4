@@ -22,3 +22,5 @@ Use Branches,
 Agree on A Workflow,
 Follow Formatting Rules
 
+git add .
+git commit -m "Changed the dashes to commas for better visual appearance."
